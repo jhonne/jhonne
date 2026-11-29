@@ -12,6 +12,7 @@ Senior Software Engineer in Brazil, working remotely. I build Java and Spring Bo
 
 | Project | What it is | Stack |
 |---|---|---|
+| [quarkus-native-vs-jvm](https://github.com/jhonne/quarkus-native-vs-jvm) | Measured Quarkus native vs JVM on JDK 21 and 25: startup, memory, throughput, p99 | Java 21, Quarkus, GraalVM/Mandrel |
 | [evo](https://github.com/jhonne/evo) | Offline desktop app for school nutrition assessment against WHO growth references | Tauri 2, Rust, React |
 | [audio-transcriber](https://github.com/jhonne/audio-transcriber) | Local transcription, speaker diarization and requirements analysis for long recordings | Python, WhisperX, pyannote, Ollama, FastAPI |
 | [jwhats-mcp](https://github.com/jhonne/jwhats-mcp) | Read-only WhatsApp MCP server for AI agents | Go, whatsmeow, SQLite |
